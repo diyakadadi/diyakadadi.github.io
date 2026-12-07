@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diya Kadadi — Mechanical Engineer</title>
+  <title>Diya Kadadi | Mechanical Engineering Portfolio</title><meta name="description" content="UC Berkeley mechanical engineering portfolio: robotics, mechanical design, hardware validation, embedded systems and materials research.">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Mono:wght@300;400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
@@ -751,7 +751,7 @@
       .edu-card { grid-template-columns: 1fr; }
       .edu-gpa { text-align: left; }
     }
-  </style>
+  .case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}.case{padding:1.6rem;margin:0;display:flex;flex-direction:column}.case-top{display:flex;align-items:baseline;flex-wrap:wrap;gap:.4rem 1rem}.case-status{font-size:.66rem;color:var(--text2)}.case .featured-title{font-size:1.65rem;line-height:1.2}.case .featured-desc{font-size:.85rem;margin-bottom:1rem}.case details{border-top:1px solid var(--border);padding-top:.8rem;margin-top:auto}.case summary{cursor:pointer;color:var(--accent2);font-size:.8rem}.case-details h4{color:var(--accent2);font-size:.7rem;margin-top:1rem}.case-details p,.portfolio-intro{color:var(--text2);font-size:.83rem;line-height:1.8}.case-tools{font-size:.7rem;color:var(--accent3);margin-top:1.2rem}.case-link{color:var(--accent2);font-size:.75rem;margin-top:.8rem}.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0 2rem}.filters button{font:inherit;font-size:.75rem;background:var(--surface);color:var(--text);border:1px solid var(--border-hover);padding:.5rem .9rem;cursor:pointer;border-radius:3px}.filters button[aria-pressed=true]{background:var(--accent);color:var(--bg)}.cad-heading{margin:3rem 0 1rem}.cad-heading+.portfolio-intro{margin-bottom:1.5rem}.case[hidden]{display:none}section{scroll-margin-top:65px}#hero{min-height:75vh}.hero-scroll{display:none}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent2);outline-offset:4px}.reveal{opacity:1;transform:none}@media(max-width:768px){.case-grid{grid-template-columns:1fr}.nav-links{gap:.65rem;flex-wrap:wrap;justify-content:flex-end}.nav-links a{font-size:.6rem}.hero-cta{flex-wrap:wrap}.case{padding:1.2rem}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.hero-eyebrow,.hero-name,.hero-sub,.hero-badges,.hero-cta{opacity:1!important}}</style>
 </head>
 <body>
 
@@ -759,8 +759,8 @@
   <nav>
     <span class="nav-logo">DK</span>
     <div class="nav-links">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
+      <a href="#projects">Portfolio</a>
+      <a href="#about">Education</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
@@ -772,8 +772,7 @@
     <p class="hero-eyebrow">Mechanical Engineer · UC Berkeley</p>
     <h1 class="hero-name">Diya<br /><em>Kadadi</em></h1>
     <p class="hero-sub">
-      Specializing in electromechanical systems, data-driven modeling, and medical device engineering.
-      Regents' and Chancellor's Scholar. Open to internships &amp; research.
+      I design, build and test electromechanical systems — from robotics and automated validation platforms to mechanical prototypes and functional materials. UC Berkeley Regents' and Chancellor's Scholar seeking Summer 2027 mechanical engineering and hardware internships.
     </p>
     <div class="hero-badges">
       <span class="badge">Embedded Systems</span>
@@ -785,7 +784,7 @@
       <span class="badge">SPC / Six Sigma</span>
     </div>
     <div class="hero-cta">
-      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#projects" class="btn btn-primary">Explore Portfolio</a>
       <a href="#contact" class="btn btn-outline">Get In Touch</a>
     </div>
     <div class="hero-scroll">
@@ -796,10 +795,28 @@
 
   <div class="divider"></div>
 
+<section id="projects"><div class="section-header"><span class="section-num">01</span><h2 class="section-title">Engineering portfolio</h2><div class="section-line"></div></div><p class="portfolio-intro">Selected hardware, robotics, mechanical design, materials research and test engineering projects. Explore the design decisions, my contributions and the evidence behind each project.</p><div class="filters" aria-label="Filter projects"><button type="button" data-filter="All" aria-pressed="true">All</button><button type="button" data-filter="Mechanical" aria-pressed="false">Mechanical</button><button type="button" data-filter="Robotics" aria-pressed="false">Robotics</button><button type="button" data-filter="Research" aria-pressed="false">Research</button><button type="button" data-filter="Industry" aria-pressed="false">Industry</button></div><div class="case-grid"><article class="featured-card case" data-category="Robotics" id="case-1"><div class="case-top"><span class="featured-tag">Robotics</span><span class="case-status">In development · EECS C106A</span></div><h3 class="featured-title">Robotic sewing system</h3><p class="featured-desc">An SO101 robotic arm is being integrated with a sewing machine to automate straight-seam fabric feeding. The challenge is coordinating fabric motion with repeatable pedal actuation.</p><details><summary>Engineering approach &amp; results</summary><div class="case-details"><h4>Design &amp; contribution</h4><p>Working on the pedal actuator subsystem: a 12 V serial-bus servo, mechanical mounting and control coordination. Investigating a linear transmission to reduce inconsistent pedal displacement from a rotating lever.</p><h4>Results &amp; limitations</h4><p>The intended sequence is press pedal, feed fabric, release pedal, reposition. Repeatability and seam quality remain to be validated.</p></div></details><p class="case-tools">ROS 2 · ESP32 · CAD · Mechatronics</p></article>
+<article class="featured-card case" data-category="Mechanical / Robotics" id="case-2"><div class="case-top"><span class="featured-tag">Mechanical / Robotics</span><span class="case-status">Team prototype · ME C178</span></div><h3 class="featured-title">ACL recovery monitoring brace</h3><p class="featured-desc">A passive wearable knee brace combines lateral support with motion and muscle activity monitoring. Patient and athletic-trainer interviews informed a weighted concept selection matrix.</p><details><summary>Engineering approach &amp; results</summary><div class="case-details"><h4>Design &amp; contribution</h4><p>My contribution focused on body integration, fit and design, and poster development. Our team developed a two-part hinged brace with adjustable straps, an ESP32, flex sensor, IMU and EMG sensor.</p><h4>Results &amp; limitations</h4><p>All three sensors produced usable proof-of-concept signals. Moving the flex sensor behind the knee improved consistency; the final team comfort assessment was 9/10. Angle resolution and long-term durability require further work.</p></div></details><p class="case-tools">Wearable design · 3D printing · Human factors · Embedded sensing</p><a class="case-link" href="https://tinyurl.com/ACLBrace-Video-Group11" target="_blank" rel="noopener noreferrer">Prototype demonstration video ↗</a></article>
+<article class="featured-card case" data-category="Mechanical / Thermal" id="case-3"><div class="case-top"><span class="featured-tag">Mechanical / Thermal</span><span class="case-status">Team prototype · ME 126 · May 2026</span></div><h3 class="featured-title">Pudding-inator: automated ginger pudding maker</h3><p class="featured-desc">An automated appliance controls ingredient dosing and milk temperature for a temperature-sensitive coagulation reaction.</p><details><summary>Engineering approach &amp; results</summary><div class="case-details"><h4>Design &amp; contribution</h4><p>My contribution was physical prototype design and poster formatting. Our team integrated a laser-cut plywood base, aluminum heat-spreading sheet, polyimide heater, thermocouple, dual peristaltic pumps, ESP32 and OLED interface.</p><h4>Results &amp; limitations</h4><p>Six trials compared 60, 65 and 70°C at two ingredient ratios. The 1:8 ratio passed at 65 and 70°C; heater accuracy was reported as ±3°C. The complete cycle took approximately 15 minutes. Fresh ginger remained a key limitation.</p></div></details><p class="case-tools">Thermal design · CAD · Prototyping · Feedback control</p></article>
+<article class="featured-card case" data-category="Mechanical / Energy" id="case-4"><div class="case-top"><span class="featured-tag">Mechanical / Energy</span><span class="case-status">Course project · Built and tested</span></div><h3 class="featured-title">Wind turbine design and validation</h3><p class="featured-desc">Designed a functional 3D-printed turbine within manufacturing constraints, integrating a structural tower and electrical generator.</p><details><summary>Engineering approach &amp; results</summary><div class="case-details"><h4>Design &amp; contribution</h4><p>Used SolidWorks and FEA to evaluate tower stress distribution and potential failure regions; compared physical load–deflection measurements with structural predictions.</p><h4>Results &amp; limitations</h4><p>Characterized generator power during a resistance sweep at 25 mph to locate the peak-power operating point. Numerical correlation and power values are not reported here.</p></div></details><p class="case-tools">SolidWorks · FEA · DFM · Structural testing</p></article>
+<article class="featured-card case" data-category="Robotics" id="case-5"><div class="case-top"><span class="featured-tag">Robotics</span><span class="case-status">Course project · Built</span></div><h3 class="featured-title">Autonomous lawn mower prototype</h3><p class="featured-desc">A mobile robot uses environmental sensing to decide when to turn and whether to activate its mowing mechanism.</p><details><summary>Engineering approach &amp; results</summary><div class="case-details"><h4>Design &amp; contribution</h4><p>The system uses ultrasonic boundary detection, ground-color sensing, two drive motors, a separate blade motor and ESP32 controllers. ESP-NOW provides remote start/stop control.</p><h4>Results &amp; limitations</h4><p>Demonstrates integration of sensing, actuation and wireless control in a mobile prototype; not a commercial safety-validated mower.</p></div></details><p class="case-tools">ESP32 · ESP-NOW · Sensors · Motor control</p></article>
+<article class="featured-card case" data-category="Mechanical / Robotics" id="case-6"><div class="case-top"><span class="featured-tag">Mechanical / Robotics</span><span class="case-status">UC Berkeley CADathon · Concept</span></div><h3 class="featured-title">Subway Underground Collection Robot (SUCR)</h3><p class="featured-desc">A rail-guided collection robot concept addresses worker exposure to live tracks during maintenance and debris collection.</p><details><summary>Engineering approach &amp; results</summary><div class="case-details"><h4>Design &amp; contribution</h4><p>Developed a low-profile flanged-wheel architecture constrained by the rails, with an underside brush and rear collection bin for irregular debris.</p><h4>Results &amp; limitations</h4><p>CAD concept demonstrates packaging and mechanism design. Track compatibility, electrical isolation and autonomous operation have not been physically validated.</p></div></details><p class="case-tools">CAD · Mechanism design · Design for safety</p></article>
+<article class="featured-card case" data-category="Research" id="case-7"><div class="case-top"><span class="featured-tag">Research</span><span class="case-status">Messersmith Laboratory · Ongoing</span></div><h3 class="featured-title">Surgical bioadhesives and hemostatic materials</h3><p class="featured-desc">Investigating polymeric adhesive materials for surgical interfaces, including hemostasis, fetal membrane sealing and bone repair.</p><details><summary>Engineering approach &amp; results</summary><div class="case-details"><h4>Design &amp; contribution</h4><p>Synthesize and characterize materials, investigate structure–property relationships, and evaluate adhesion, mechanical response and degradation using controlled experiments. Lead undergraduate work on an adhesive hemostat project.</p><h4>Results &amp; limitations</h4><p>Use lap shear, tensile, burst pressure, fatigue, rheology and DSC alongside HPLC, NMR and UV–Vis. Research is ongoing; unpublished formulations and results are not disclosed.</p></div></details><p class="case-tools">Materials · Instron · Rheology · Failure analysis</p></article>
+<article class="featured-card case" data-category="Research" id="case-8"><div class="case-top"><span class="featured-tag">Research</span><span class="case-status">Messersmith Laboratory · Research</span></div><h3 class="featured-title">Implantable bioelectronics and sustainable polymers</h3><p class="featured-desc">Exploring materials at the interface of biological tissues and electronic devices, including collaboration with the Lin Lab.</p><details><summary>Engineering approach &amp; results</summary><div class="case-details"><h4>Design &amp; contribution</h4><p>Contribute to adhesive materials research and characterization relevant to device integration.</p><h4>Results &amp; limitations</h4><p>Co-author on submitted manuscript: Amplified Energy Harvesting via Triboelectroionic Coupling in Sodium-Coordinated Sustainable Poly(disulfide) Systems. Submission is not a publication or acceptance claim.</p></div></details><p class="case-tools">Polymer science · Biointerfaces · Characterization</p></article>
+<article class="featured-card case" data-category="Industry / Robotics" id="case-9"><div class="case-top"><span class="featured-tag">Industry / Robotics</span><span class="case-status">SharkNinja · Robotics &amp; Mechatronics Internship · 2026</span></div><h3 class="featured-title">Automated robotic vacuum validation</h3><p class="featured-desc">Developed engineering tools for quantitative performance evaluation of robotic vacuum systems.</p><details><summary>Engineering approach &amp; results</summary><div class="case-details"><h4>Design &amp; contribution</h4><p>Worked on an automated brush hair-wrap validation platform integrating a SolidWorks fixture, Hall-effect sensing, load cells, current sensing, DAQ and custom PCB hardware. Also developed a Raspberry Pi computer-vision GUI for debris collection measurement.</p><h4>Results &amp; limitations</h4><p>Replaced a manual debris evaluation workflow with quantitative measurement capability. Internal designs, datasets and performance figures are intentionally omitted.</p></div></details><p class="case-tools">Test automation · Python · Computer vision · PCB · DAQ</p></article>
+<article class="featured-card case" data-category="Industry" id="case-10"><div class="case-top"><span class="featured-tag">Industry</span><span class="case-status">Recor Medical · Internship · 2025</span></div><h3 class="featured-title">Medical device design quality and data analysis</h3><p class="featured-desc">Supported design quality and complaint trending for ultrasound renal denervation technology.</p><details><summary>Engineering approach &amp; results</summary><div class="case-details"><h4>Design &amp; contribution</h4><p>Used Python, JMP and Excel for statistical process control and complaint analysis; supported validation documentation, CAPA/NCMR and quality-system transformation.</p><h4>Results &amp; limitations</h4><p>Contributed to standardized investigation workflows within a $7M quality transformation initiative. Confidential product and quality records are omitted.</p></div></details><p class="case-tools">SPC · V&amp;V · dFMEA · Python</p></article></div><h2 class="section-title cad-heading">CAD &amp; simulation gallery</h2><p class="portfolio-intro">Additional mechanical modeling, assembly and engineering drawing exercises.</p><div class="project-grid"><article class="project-card"><div class="project-num">CAD / 01</div><h3 class="project-title">Six-part mechanical vise</h3><p class="featured-col-text">Part modeling, assembly mates and exploded documentation.</p></article>
+<article class="project-card"><div class="project-num">CAD / 02</div><h3 class="project-title">Clevis bracket</h3><p class="featured-col-text">Mechanical part modeling and dimensioned 2D drawing.</p></article>
+<article class="project-card"><div class="project-num">CAD / 03</div><h3 class="project-title">Belt tensioner</h3><p class="featured-col-text">Bracket geometry, mounting features and engineering drawing.</p></article>
+<article class="project-card"><div class="project-num">CAD / 04</div><h3 class="project-title">Wrench stress analysis</h3><p class="featured-col-text">Wrench CAD and FEA visualization of von Mises stress and displacement.</p></article>
+<article class="project-card"><div class="project-num">CAD / 05</div><h3 class="project-title">Pivot holder</h3><p class="featured-col-text">Symmetric support geometry and pivot interfaces.</p></article>
+<article class="project-card"><div class="project-num">CAD / 06</div><h3 class="project-title">Vacuum cleaner hose</h3><p class="featured-col-text">Transition geometry and curved duct modeling.</p></article>
+<article class="project-card"><div class="project-num">CAD / 07</div><h3 class="project-title">Wall-mounted liquid dispenser</h3><p class="featured-col-text">Component geometry and assembly modeling.</p></article>
+<article class="project-card"><div class="project-num">CAD / 08</div><h3 class="project-title">Trombone</h3><p class="featured-col-text">Curved tubing and instrument geometry.</p></article>
+<article class="project-card"><div class="project-num">CAD / 09</div><h3 class="project-title">Screwdriver</h3><p class="featured-col-text">Handle and shaft geometry.</p></article></div></section><div class="divider"></div>
   <!-- ABOUT / EDUCATION -->
   <section id="about">
     <div class="section-header reveal">
-      <span class="section-num">01</span>
+      <span class="section-num">02</span>
       <h2 class="section-title">Education</h2>
       <div class="section-line"></div>
     </div>
@@ -811,7 +828,7 @@
         <div class="edu-honor">Regents' &amp; Chancellor's Scholar — Top 200 / 125,000 Applicants</div>
         <div class="edu-courses-label">Relevant Coursework</div>
         <div class="edu-courses">
-          Electronics for IoT · Engineering Dynamics · 3D Modeling for Design ·
+          Robotics · Fluid Mechanics · Materials Mechanics · Electronics for IoT · Engineering Dynamics · 3D Modeling for Design ·
           Solid Mechanics · Designing for the Human Body · Organic Chemistry ·
           MATLAB &amp; Python · Biochemistry · Negotiations · Foreign Policy
         </div>
@@ -826,89 +843,6 @@
 
   <div class="divider"></div>
 
-  <!-- FEATURED PROJECT -->
-  <section>
-    <div class="section-header reveal">
-      <span class="section-num">02</span>
-      <h2 class="section-title">Featured Work</h2>
-      <div class="section-line"></div>
-    </div>
-
-    <div class="featured-card reveal">
-      <span class="featured-tag">Capstone · Embedded Systems · Medical Device</span>
-      <div class="featured-title">ACL Smart Brace — Embedded Recovery System</div>
-      <p class="featured-desc">
-        Designed an ACL brace as an electromechanical embedded system integrating IMU, flex, and EMG sensors
-        to monitor joint kinematics in real time. Built a complete hardware prototype with lateral knee support
-        and embedded signal-processing algorithms for clinical-grade gait analysis.
-      </p>
-      <div class="featured-grid">
-        <div>
-          <div class="featured-col-title">System Design</div>
-          <div class="featured-col-text">Multi-sensor architecture, SolidWorks enclosure, embedded hardware integration</div>
-        </div>
-        <div>
-          <div class="featured-col-title">Signal Processing</div>
-          <div class="featured-col-text">IMU fusion, EMG filtering, flex-sensor calibration, real-time data pipeline</div>
-        </div>
-        <div>
-          <div class="featured-col-title">Clinical Impact</div>
-          <div class="featured-col-text">Real-time recovery monitoring, gait metrics, knee kinematic characterization</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="section-header reveal">
-      <span class="section-num">03</span>
-      <h2 class="section-title">Engineering Projects</h2>
-      <div class="section-line"></div>
-    </div>
-
-    <div class="project-grid">
-
-      <div class="project-card reveal">
-        <div class="project-num">01 / Wind Energy</div>
-        <div class="project-title">Wind Turbine Design &amp; Testing</div>
-        <ul class="project-bullets">
-          <li>Design, 3D-print, and test a functional turbine in SolidWorks within strict DFM constraints</li>
-          <li>FEA simulation to predict tower stress distribution and identify failure regions</li>
-          <li>Validate structural integrity against physical stiffness tests via load vs. deflection R² correlation</li>
-          <li>Characterize generator power output across resistance sweep at 25 mph to identify peak efficiency</li>
-        </ul>
-      </div>
-
-      <div class="project-card reveal">
-        <div class="project-num">02 / Precision Mfg.</div>
-        <div class="project-title">Multi-Component Mechanical Vise</div>
-        <ul class="project-bullets">
-          <li>Assembled 6-part precision vise from engineering drawings using SolidWorks</li>
-          <li>Modeled all components (base, jaw, screw, handle, keys) in part files then fully mated assembly</li>
-          <li>Created rendered and exploded views with flow lines for engineering review documentation</li>
-          <li>Verified dimensional compatibility via tolerance analysis across all mating interfaces</li>
-        </ul>
-      </div>
-
-      <div class="project-card reveal">
-        <div class="project-num">03 / Materials Science</div>
-        <div class="project-title">Hydrogel Adhesives Research</div>
-        <ul class="project-bullets">
-          <li>Organic synthesis of polymeric materials for fetal surgery, bone repair, and hemostatic applications</li>
-          <li>HPLC, NMR, and UV-Vis spectrophotometry to quantify polymer degradation profiles</li>
-          <li>Mechanical testing: lap shear, tensile, burst pressure, fatigue, rheology on biological substrates</li>
-          <li>DSC thermal analysis for glass transition and failure characterization — publication pending</li>
-        </ul>
-      </div>
-
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
   <!-- EXPERIENCE -->
   <section id="experience">
     <div class="section-header reveal">
@@ -917,7 +851,7 @@
       <div class="section-line"></div>
     </div>
 
-    <div class="exp-timeline">
+    <div class="exp-timeline"><div class="exp-item reveal"><div class="exp-meta"><span class="exp-date">Jul – Sep 2026</span><div class="exp-org">SharkNinja<br>Robotics &amp; Mechatronics</div></div><div><div class="exp-role">Robotics &amp; Mechatronics Intern</div><ul class="exp-bullets"><li>Developed automated robotic vacuum validation hardware integrating mechanical fixtures, sensors, DAQ and embedded electronics.</li><li>Built a Raspberry Pi computer-vision GUI for quantitative debris collection evaluation.</li></ul></div></div>
 
       <div class="exp-item reveal">
         <div class="exp-meta">
@@ -1070,5 +1004,5 @@
     reveals.forEach(el => observer.observe(el));
   </script>
 
-</body>
+<script>document.querySelectorAll('.filters button').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));document.querySelectorAll('.case').forEach(card=>{card.hidden=button.dataset.filter!=='All'&&!card.dataset.category.includes(button.dataset.filter);});}));</script></body>
 </html>
